@@ -33,7 +33,7 @@ Review (Mac) ◀── Pipeline window ────── status, tasks, metrics
 One-time on the Mac:
 
 ```sh
-cd '/Users/zacharysturman/Workspace/Projects/Chew Sense/ChewSense'
+cd <repository-root>
 uv sync --locked
 tools/loop-service install     # LaunchAgent: starts now and at every login
 ```

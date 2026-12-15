@@ -59,7 +59,7 @@ The existing iPhone target requires iOS 26.1 or later; Review requires macOS 14
 or later. ffmpeg **and ffprobe** must be on PATH.
 
 ```sh
-cd '/Users/zacharysturman/Workspace/Projects/Chew Sense/ChewSense'
+cd <repository-root>
 uv sync --locked
 command -v ffmpeg
 command -v ffprobe
@@ -133,7 +133,7 @@ ZIP or its enclosing Downloads directory. Set `SESSION` to that folder's exact
 session ID from `session.json`.
 
 ```sh
-cd '/Users/zacharysturman/Workspace/Projects/Chew Sense/ChewSense'
+cd <repository-root>
 SOURCE='/absolute/path/to/extracted/session-folder'
 SESSION='exact-session-id'
 PILOT="$PWD/workspace/experiments/first-recording"

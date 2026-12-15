@@ -130,7 +130,6 @@ open ChewSenseReview.xcodeproj
 
 Select scheme **ChewSenseReview**, choose My Mac, and choose Product → Run. Xcode builds, installs and opens the app; a successful device installation remains available for later testing.
 
-Retained local audit build: [open the saved application bundle](</Users/zacharysturman/Library/Logs/BetterWorkspace/AppLaunchAudit/2026-10-05/derived/15e02c3a5bc5/Build/Products/Debug/ChewSenseReview.app>). Rebuild from Xcode for distributable signing.
 
 ### ChewSenseReview / mac screenshot
 

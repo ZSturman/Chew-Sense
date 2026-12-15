@@ -31,7 +31,7 @@ User: Review the app purpose and screenshot; decide whether to ship it, retain i
 
 Blockers:
 
-- /Users/zacharysturman/Workspace/Projects/Chew Sense/ChewSense/apps/live-ios/ChewSenseLive/Views/CameraPreviewView.swift:10:8: error: Unable to resolve module dependency: 'UIKit' (in target 'ChewSenseLive' from project 'ChewSenseLive')
+- <repository-root>/apps/live-ios/ChewSenseLive/Views/CameraPreviewView.swift:10:8: error: Unable to resolve module dependency: 'UIKit' (in target 'ChewSenseLive' from project 'ChewSenseLive')
 
 <!-- WORKSPACE-VERIFICATION:END -->
 
